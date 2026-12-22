@@ -1,6 +1,9 @@
 
 yanic/
 
+# macOS
+.DS_Store
+
 # LaTeX build artifacts
 *.aux
 *.bbl
